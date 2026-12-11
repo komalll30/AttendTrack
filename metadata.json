@@ -1,0 +1,6 @@
+{
+  "name": "AttendTrack — Student Attendance Tracker",
+  "description": "Track class attendance, monitor the 75% threshold, calculate recovery classes, and manage subject records offline with localStorage.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
